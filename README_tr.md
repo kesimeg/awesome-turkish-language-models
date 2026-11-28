@@ -71,6 +71,7 @@ Bu reponun amacı, Türkçe yapay zeka modelleri, veri setleri ve makaleler hakk
 
 #### Ses modelleri
 - [Trendyol/Trendyol-TTS](https://huggingface.co/Trendyol/Trendyol-TTS) Türkçe metinden ses üreten model
+- [seslen-tr/seslen-tts](https://huggingface.co/seslen-tr/seslen-tts) İşlemcide ONNX Runtime ile çalışan Türkçe metinden ses modeli, ekran kartı gerekmez
 
 #### Çok-kipli modeller
 - [kesimeg/lora-turkish-clip](https://huggingface.co/kesimeg/lora-turkish-clip) Türkçe veri ile ince ayar yapılmış CLIP modeli
@@ -141,6 +142,7 @@ Bu reponun amacı, Türkçe yapay zeka modelleri, veri setleri ve makaleler hakk
 - [CohereLabsCommunity/multilingual-reward-bench](https://huggingface.co/datasets/CohereLabsCommunity/multilingual-reward-bench) Reward kıyaslama veriseti (terchih/beğeni tahmini)
 - [boun-tabilab's Tabilab Collection](https://huggingface.co/collections/boun-tabilab/tabibench) Klasik NLP problemleri için oluşturulmuş bir koleksiyon (NER, özetleme, sınıflandırma, etc.)
 - [AIM-Intelligence/XL-SafetyBench](https://huggingface.co/datasets/AIM-Intelligence/XL-SafetyBench) Jailbreak ve kültürel hassasiyeti ölçen kıyaslama veri seti
+- [mvdelibas/tr-cbs-komut](https://huggingface.co/datasets/mvdelibas/tr-cbs-komut) Türkçe doğal dil harita komutları ve JSON karşılıkları; modelin soru sorması gereken istekler de var
 
 #### Görsel ve Metinlerden oluşanlar
 - [CohereLabs/m-WildVision](https://huggingface.co/datasets/CohereLabs/m-WildVision)
@@ -170,6 +172,8 @@ Bu reponun amacı, Türkçe yapay zeka modelleri, veri setleri ve makaleler hakk
 - [Wiktionary](https://tr.wiktionary.org/wiki/Vikis%C3%B6zl%C3%BCk:Anasayfa)
 - [Zemberek](https://github.com/ahmetaa/zemberek-nlp) Türkçe doğal dil işleme araçları
 - [3rt4nm4n/turkish-apis](https://github.com/3rt4nm4n/turkish-apis) Türkçe APIların listesi
+- [turkce-normalize](https://github.com/seslen-tr/turkce-normalize) TTS için Türkçe metin normalizasyonu: sayı, tarih, saat, para birimi ve kısaltmaları okunuşa çevirir
+- [turkce-vurgu](https://github.com/seslen-tr/turkce-vurgu) Türkçe G2P ve sözcük vurgusu: metinden vurgu işaretli IPA, espeak gerektirmez
 
 ### MCPler
 - [THY-MCP](https://mcp.turkishtechlab.com/)
