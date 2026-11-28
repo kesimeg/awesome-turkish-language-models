@@ -76,6 +76,7 @@ The purpose of this repo is to share and spread the information of Turkish AI mo
 
 #### Speech models
 - [Trendyol/Trendyol-TTS](https://huggingface.co/Trendyol/Trendyol-TTS) Turkish Text-to-Speech model
+- [seslen-tr/seslen-tts](https://huggingface.co/seslen-tr/seslen-tts) Turkish text-to-speech that runs on CPU with ONNX Runtime, no GPU needed
 
 #### Multi-modal models
 - [kesimeg/lora-turkish-clip](https://huggingface.co/kesimeg/lora-turkish-clip) CLIP model finetuned on turkish dataset
@@ -150,6 +151,7 @@ Turkish Tree of Thoughts (ToT) dataset
 - [CohereLabsCommunity/multilingual-reward-bench](https://huggingface.co/datasets/CohereLabsCommunity/multilingual-reward-bench) Reward benchmark (preference prediction)
 - [boun-tabilab's Tabilab Collection](https://huggingface.co/collections/boun-tabilab/tabibench) A collection of benchmarks for classical NLP tasks (NER, summarization, classification, etc.)
 - [AIM-Intelligence/XL-SafetyBench](https://huggingface.co/datasets/AIM-Intelligence/XL-SafetyBench) Jailbreak and cultural sensitivity benchmark
+- [mvdelibas/tr-cbs-komut](https://huggingface.co/datasets/mvdelibas/tr-cbs-komut) Turkish natural-language map commands paired with JSON, including requests where the model should ask a clarifying question
 
 #### Visual and Text
 - [CohereLabs/m-WildVision](https://huggingface.co/datasets/CohereLabs/m-WildVision)
@@ -180,6 +182,8 @@ Turkish Tree of Thoughts (ToT) dataset
 - [Wiktionary](https://tr.wiktionary.org/wiki/Vikis%C3%B6zl%C3%BCk:Anasayfa)
 - [Zemberek](https://github.com/ahmetaa/zemberek-nlp) Some turkish NLP tools
 - [3rt4nm4n/turkish-apis](https://github.com/3rt4nm4n/turkish-apis) A list of turkish-apis
+- [turkce-normalize](https://github.com/seslen-tr/turkce-normalize) Turkish text normalization for TTS: numbers, dates, times, currency and abbreviations to their spoken form
+- [turkce-vurgu](https://github.com/seslen-tr/turkce-vurgu) Turkish G2P and word stress: text to stress-marked IPA, without espeak
 
 ### MCPs
 - [THY-MCP](https://mcp.turkishtechlab.com/)
