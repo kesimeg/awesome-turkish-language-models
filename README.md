@@ -47,6 +47,7 @@ The purpose of this repo is to share and spread the information of Turkish AI mo
 - [Trendyol/Trendyol-LLM-Asure-12B](https://huggingface.co/Trendyol/Trendyol-LLM-Asure-12B) Mutimodal model
 - [ytu-ce-cosmos/Turkish-Gemma-4b-T1-Scout](https://huggingface.co/ytu-ce-cosmos/Turkish-Gemma-4b-T1-Scout) Trained for reasoning and web-search tool calling
 - [runelab-ai/Hati-Glint-SQL-9B-v1](https://huggingface.co/runelab-ai/Hati-Glint-SQL-9B-v1) Turkish/English text-to-SQL model, Qwen3.5-9B fine-tune, Apache-2.0, by [RuneLab](https://runelab.ai/models/hati-glint-sql).
+- [Polyvorn/Vorn-1.0-3B](https://huggingface.co/Polyvorn/Vorn-1.0-3B) Turkish and English fine-tune of Nanbeige4.3-3B-Uncensored for local coding and tool calling, distributed as GGUF (2.40–3.19 GiB).
 
 #### VLMs
 - [ytu-ce-cosmos/Turkish-LLaVA](https://huggingface.co/ytu-ce-cosmos/Turkish-LLaVA-v0.1)

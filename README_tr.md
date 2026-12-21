@@ -45,6 +45,7 @@ Bu reponun amacı, Türkçe yapay zeka modelleri, veri setleri ve makaleler hakk
 - [vngrs-ai/Kumru-2B](https://huggingface.co/vngrs-ai/Kumru-2B) Kumru modeli Mistral mimarisine sahip. [Sıfırdan](https://medium.com/vngrs/kumru-llm-34d1628cfd93) (ince ayar yapılmış bir modeli değil) eğitilmiş bir model.
 - [Trendyol/Trendyol-LLM-Asure-12B](https://huggingface.co/Trendyol/Trendyol-LLM-Asure-12B) Çok kipli model
 - [ytu-ce-cosmos/Turkish-Gemma-4b-T1-Scout](https://huggingface.co/ytu-ce-cosmos/Turkish-Gemma-4b-T1-Scout) Akıl yürütme, internet aramaları için eğitilmiş
+- [Polyvorn/Vorn-1.0-3B](https://huggingface.co/Polyvorn/Vorn-1.0-3B) Nanbeige4.3-3B-Uncensored tabanlı, Türkçe ve İngilizce kodlama ve araç çağırma için ince ayarlanmış yerel dil modeli (GGUF, 2,40–3,19 GiB).
 
 #### VLMs
 - [ytu-ce-cosmos/Turkish-LLaVA](https://huggingface.co/ytu-ce-cosmos/Turkish-LLaVA-v0.1)
