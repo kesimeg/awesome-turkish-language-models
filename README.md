@@ -76,6 +76,7 @@ The purpose of this repo is to share and spread the information of Turkish AI mo
 
 #### Speech models
 - [Trendyol/Trendyol-TTS](https://huggingface.co/Trendyol/Trendyol-TTS) Turkish Text-to-Speech model
+- [kasparovabi/drama-3-tr-speaker](https://huggingface.co/kasparovabi/drama-3-tr-speaker) Distilled 32-expert speaker that runs Fish Audio Drama 3 (35B MoE) in Turkish on one 16 GB GPU, with voice cloning from a reference clip and inline emotion directions such as `[fısıldayarak]`. 2.27% WER on Freya-TR-Eval. [Code](https://github.com/kasparovabi/drama-3-tr)
 
 #### Multi-modal models
 - [kesimeg/lora-turkish-clip](https://huggingface.co/kesimeg/lora-turkish-clip) CLIP model finetuned on turkish dataset

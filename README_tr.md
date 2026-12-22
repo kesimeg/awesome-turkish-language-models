@@ -71,6 +71,7 @@ Bu reponun amacı, Türkçe yapay zeka modelleri, veri setleri ve makaleler hakk
 
 #### Ses modelleri
 - [Trendyol/Trendyol-TTS](https://huggingface.co/Trendyol/Trendyol-TTS) Türkçe metinden ses üreten model
+- [kasparovabi/drama-3-tr-speaker](https://huggingface.co/kasparovabi/drama-3-tr-speaker) Fish Audio Drama 3 (35B MoE) modelini tek 16 GB ekran kartında Türkçe konuşturan damıtılmış 32 uzmanlı konuşmacı. Referans sesten ses klonlamayı ve `[fısıldayarak]` gibi satır içi duygu yönergelerini destekler. Freya-TR-Eval WER %2,27. [Kod](https://github.com/kasparovabi/drama-3-tr)
 
 #### Çok-kipli modeller
 - [kesimeg/lora-turkish-clip](https://huggingface.co/kesimeg/lora-turkish-clip) Türkçe veri ile ince ayar yapılmış CLIP modeli
