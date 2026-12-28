@@ -150,6 +150,7 @@ Turkish Tree of Thoughts (ToT) dataset
 - [CohereLabsCommunity/multilingual-reward-bench](https://huggingface.co/datasets/CohereLabsCommunity/multilingual-reward-bench) Reward benchmark (preference prediction)
 - [boun-tabilab's Tabilab Collection](https://huggingface.co/collections/boun-tabilab/tabibench) A collection of benchmarks for classical NLP tasks (NER, summarization, classification, etc.)
 - [AIM-Intelligence/XL-SafetyBench](https://huggingface.co/datasets/AIM-Intelligence/XL-SafetyBench) Jailbreak and cultural sensitivity benchmark
+- [Wold Türkçe Sınavı](https://wold.cloud/turkce-yapay-zeka-sinavi) 85 short questions on Turkish language mechanics (suffixes, spelling, idioms, alphabetical order, syllabic verse) with answers of 4 open models. Questions and raw answers are in [JSON](https://wold.cloud/turkce-sinavi.json)
 
 #### Visual and Text
 - [CohereLabs/m-WildVision](https://huggingface.co/datasets/CohereLabs/m-WildVision)
