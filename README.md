@@ -173,6 +173,7 @@ Turkish Tree of Thoughts (ToT) dataset
 ### Tutorials and Codes
 - [METU NLP Lab Git repo](https://github.com/metunlp)
 - [wikipedia ToT data generation notebook](https://colab.research.google.com/drive/1mHOtErnLLoifkm0ySLc3_F9UqRa3SkSV?usp=sharing)
+- [wsp-turkish-audit](https://github.com/Mohammed-Darrige/wsp-turkish-audit) Controlled evaluation and mechanistic audit of gradient-free weight editing across Turkish encoders and LLMs (BERT-TR, ELECTRA-TR, Qwen3.5-0.8B, Qwen2.5-3B)
 
 
 ### Tools and APIs
